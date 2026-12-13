@@ -42,5 +42,5 @@ A personal coach app designed to help those with low agency or self-sabotaging t
     
     > +10 momentum
     > 
-    - this allows the user to have a back record of their efforts towrads their goals so they dont feel completely hopeless, although they should not rely on it completely for self-worth, self-esteem, it can offer a sense of self-trust and encourage the user
+    - this allows the user to have a back record of their efforts towards their goals so they dont feel completely hopeless, although they should not rely on it completely for self-worth, self-esteem, it can offer a sense of self-trust and encourage the user
     - ‘You don’t need more discipline. You need evidence that you can trust yourself’
