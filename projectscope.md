@@ -29,7 +29,7 @@ A personal coach app designed to help those with low agency or self-sabotaging t
 - energy tracker - after each habit, user can rate/track their energy to get an understanding of their daily stamina and different capacities
     - ask energy level and suggest ways to energise or let the user choose to work on lower energy goals for the day or for shorter periods of time/reduced time for each habit
 - measures momentum, returning over streaks breaking
-    - celebrates how quickly the user bounces bacc and returns to their goals and deletes the psychological debt
+    - celebrates how quickly the user bounces back and returns to their goals and deletes the psychological debt
     - recovery > consistency
     - record and encourage through average recovery time
     
